@@ -1,0 +1,91 @@
+[
+  { "char": "ア", "correct": "A", "options": ["A", "I", "U", "E"] },
+  { "char": "イ", "correct": "I", "options": ["I", "A", "U", "E"] },
+  { "char": "ウ", "correct": "U", "options": ["U", "O", "A", "I"] },
+  { "char": "エ", "correct": "E", "options": ["E", "A", "O", "U"] },
+  { "char": "オ", "correct": "O", "options": ["O", "U", "A", "E"] },
+
+  { "char": "カ", "correct": "KA", "options": ["KA", "KI", "KU", "KE"] },
+  { "char": "キ", "correct": "KI", "options": ["KI", "KA", "KU", "KO"] },
+  { "char": "ク", "correct": "KU", "options": ["KU", "KE", "KO", "KA"] },
+  { "char": "ケ", "correct": "KE", "options": ["KE", "KA", "KI", "KO"] },
+  { "char": "コ", "correct": "KO", "options": ["KO", "KU", "KA", "KE"] },
+
+  { "char": "サ", "correct": "SA", "options": ["SA", "SHI", "SU", "SE"] },
+  { "char": "シ", "correct": "SHI", "options": ["SHI", "SA", "SU", "SE"] },
+  { "char": "ス", "correct": "SU", "options": ["SU", "SE", "SA", "SHI"] },
+  { "char": "セ", "correct": "SE", "options": ["SE", "SA", "SHI", "SU"] },
+  { "char": "ソ", "correct": "SO", "options": ["SO", "SU", "SE", "SA"] },
+
+  { "char": "タ", "correct": "TA", "options": ["TA", "CHI", "TSU", "TE"] },
+  { "char": "チ", "correct": "CHI", "options": ["CHI", "TA", "TSU", "TE"] },
+  { "char": "ツ", "correct": "TSU", "options": ["TSU", "TE", "TA", "CHI"] },
+  { "char": "テ", "correct": "TE", "options": ["TE", "TA", "CHI", "TSU"] },
+  { "char": "ト", "correct": "TO", "options": ["TO", "TE", "TSU", "CHI"] },
+
+  { "char": "ナ", "correct": "NA", "options": ["NA", "NI", "NU", "NE"] },
+  { "char": "ニ", "correct": "NI", "options": ["NI", "NA", "NU", "NE"] },
+  { "char": "ヌ", "correct": "NU", "options": ["NU", "NE", "NA", "NI"] },
+  { "char": "ネ", "correct": "NE", "options": ["NE", "NA", "NI", "NU"] },
+  { "char": "ノ", "correct": "NO", "options": ["NO", "NU", "NE", "NA"] },
+
+  { "char": "ハ", "correct": "HA", "options": ["HA", "HI", "FU", "HE"] },
+  { "char": "ヒ", "correct": "HI", "options": ["HI", "HA", "FU", "HE"] },
+  { "char": "フ", "correct": "FU", "options": ["FU", "HI", "HA", "HO"] },
+  { "char": "ヘ", "correct": "HE", "options": ["HE", "HA", "HI", "FU"] },
+  { "char": "ホ", "correct": "HO", "options": ["HO", "FU", "HI", "HE"] },
+
+  { "char": "マ", "correct": "MA", "options": ["MA", "MI", "MU", "ME"] },
+  { "char": "ミ", "correct": "MI", "options": ["MI", "MA", "MU", "ME"] },
+  { "char": "ム", "correct": "MU", "options": ["MU", "ME", "MA", "MI"] },
+  { "char": "メ", "correct": "ME", "options": ["ME", "MA", "MI", "MU"] },
+  { "char": "モ", "correct": "MO", "options": ["MO", "MU", "ME", "MA"] },
+
+  { "char": "ヤ", "correct": "YA", "options": ["YA", "YU", "YO", "WA"] },
+  { "char": "ユ", "correct": "YU", "options": ["YU", "YA", "YO", "WA"] },
+  { "char": "ヨ", "correct": "YO", "options": ["YO", "YU", "YA", "WA"] },
+
+  { "char": "ラ", "correct": "RA", "options": ["RA", "RI", "RU", "RE"] },
+  { "char": "リ", "correct": "RI", "options": ["RI", "RA", "RU", "RE"] },
+  { "char": "ル", "correct": "RU", "options": ["RU", "RE", "RA", "RI"] },
+  { "char": "レ", "correct": "RE", "options": ["RE", "RA", "RI", "RU"] },
+  { "char": "ロ", "correct": "RO", "options": ["RO", "RU", "RE", "RA"] },
+
+  { "char": "ワ", "correct": "WA", "options": ["WA", "WO", "O", "YA"] },
+  { "char": "ヲ", "correct": "WO", "options": ["WO", "WA", "O", "YO"] },
+  { "char": "ン", "correct": "N", "options": ["N", "NA", "NU", "NE"] },
+
+  { "char": "ガ", "correct": "GA", "options": ["GA", "KA", "GI", "GU"] },
+  { "char": "ギ", "correct": "GI", "options": ["GI", "GA", "GU", "GE"] },
+  { "char": "グ", "correct": "GU", "options": ["GU", "GA", "GI", "GO"] },
+  { "char": "ゲ", "correct": "GE", "options": ["GE", "GA", "GI", "GU"] },
+  { "char": "ゴ", "correct": "GO", "options": ["GO", "GU", "GA", "GE"] },
+
+  { "char": "ザ", "correct": "ZA", "options": ["ZA", "SA", "JI", "ZU"] },
+  { "char": "ジ", "correct": "JI", "options": ["JI", "ZA", "ZU", "ZE"] },
+  { "char": "ズ", "correct": "ZU", "options": ["ZU", "JI", "ZA", "ZE"] },
+  { "char": "ゼ", "correct": "ZE", "options": ["ZE", "ZA", "JI", "ZU"] },
+  { "char": "ゾ", "correct": "ZO", "options": ["ZO", "ZU", "ZE", "ZA"] },
+
+  { "char": "ダ", "correct": "DA", "options": ["DA", "TA", "DE", "DO"] },
+  { "char": "ヂ", "correct": "JI", "options": ["JI", "DA", "DI", "ZU"] },
+  { "char": "ヅ", "correct": "ZU", "options": ["ZU", "JI", "DA", "DO"] },
+  { "char": "デ", "correct": "DE", "options": ["DE", "DA", "DO", "DI"] },
+  { "char": "ド", "correct": "DO", "options": ["DO", "DE", "DA", "DI"] },
+
+  { "char": "バ", "correct": "BA", "options": ["BA", "PA", "BI", "BU"] },
+  { "char": "ビ", "correct": "BI", "options": ["BI", "BA", "BU", "BE"] },
+  { "char": "ブ", "correct": "BU", "options": ["BU", "BA", "BI", "BO"] },
+  { "char": "ベ", "correct": "BE", "options": ["BE", "BA", "BI", "BU"] },
+
+  { "char": "ボ", "correct": "BO", "options": ["BO", "BU", "BE", "BA"] },
+
+  { "char": "パ", "correct": "PA", "options": ["PA", "BA", "PI", "PU"] },
+  { "char": "ピ", "correct": "PI", "options": ["PI", "PA", "PU", "PE"] },
+  { "char": "プ", "correct": "PU", "options": ["PU", "PI", "PA", "PO"] },
+  { "char": "ペ", "correct": "PE", "options": ["PE", "PA", "PI", "PU"] },
+  { "char": "ポ", "correct": "PO", "options": ["PO", "PU", "PE", "PA"] },
+
+  { "char": "ヴ", "correct": "VU", "options": ["VU", "U", "BU", "PU"] }
+]
+    

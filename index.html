@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz de Katakana</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f0f0f0;
+    }
+    .quiz-container {
+      background: #fff;
+      padding: 20px;
+      margin: 50px auto;
+      width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    .question {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+    .options button {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      width: 80%;
+      font-size: 1.2em;
+      cursor: pointer;
+    }
+    .result {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+	.controls {
+  margin-top: 20px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <div class="question" id="question"></div>
+    <div class="options" id="options"></div>
+    <div class="result" id="result"></div>
+    <div class="controls">
+    <button id="restartBtn" >🔄 Reiniciar Quiz</button>
+  </div>
+
+
+  </div>  
+
+  <script>
+   let quizData = [];
+
+fetch("quizData.json")
+  .then(response => response.json())
+  .then(data => {
+    quizData = data;
+    shuffle(quizData); 
+    loadQuestion();
+    document.getElementById("restartBtn"); // ✅ esconde botão no início
+  })
+  .catch(error => console.error("Erro ao carregar quizData:", error));
+
+function shuffle(array) {
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [array[i], array[j]] = [array[j], array[i]];
+  }
+  return array;
+}
+
+// Embaralhar perguntas logo no início
+
+let currentQuestion = 0;
+let correctCount = 0;
+let wrongCount = 0;
+let unansweredCount = 0;
+
+  
+function loadQuestion() {
+  const q = quizData[currentQuestion];
+  document.getElementById("question").textContent = q.char;
+
+  const optionsDiv = document.getElementById("options");
+  optionsDiv.innerHTML = "";
+
+  // embaralhar as opções de resposta
+  const shuffledOptions = shuffle([...q.options]);
+
+  shuffledOptions.forEach(opt => {
+    const btn = document.createElement("button");
+    btn.textContent = opt;
+    btn.onclick = () => checkAnswer(opt);
+    optionsDiv.appendChild(btn);
+  });
+
+  document.getElementById("result").textContent = "";
+}
+function checkAnswer(answer) {
+  const q = quizData[currentQuestion];
+  if (answer === q.correct) {
+    correctCount++;
+    document.getElementById("result").textContent = "✅ Correto!";
+  } else {
+    wrongCount++;
+    document.getElementById("result").textContent = "❌ Errado! Resposta certa: " + q.correct;
+  }
+
+  currentQuestion++;
+  if (currentQuestion < quizData.length) {
+    setTimeout(loadQuestion, 1000);
+  } else {
+    // Quiz terminou → mostrar resumo
+    unansweredCount = quizData.length - (correctCount + wrongCount);
+    document.getElementById("question").textContent = "Fim do Quiz!";
+    document.getElementById("options").innerHTML = "";
+    document.getElementById("result").innerHTML =
+      `📊 Resultado:<br>
+       ✅ Corretas: ${correctCount}<br>
+       ❌ Erradas: ${wrongCount}<br>
+       ⏳ Não respondidas: ${unansweredCount}`;
+    document.getElementById("restartBtn").style.display = "block";
+  }
+}
+
+function restartQuiz() {
+// Mostrar placar parcial antes de reiniciar
+  unansweredCount = quizData.length - (correctCount + wrongCount);
+
+  document.getElementById("result").innerHTML =
+    `📊 Resultado parcial:<br>
+     ✅ Corretas: ${correctCount}<br>
+     ❌ Erradas: ${wrongCount}<br>
+     ⏳ Não respondidas: ${unansweredCount}`;
+
+  // Espera 7 segundos e reinicia
+  setTimeout(() => {
+    currentQuestion = 0;
+    correctCount = 0;
+    wrongCount = 0;
+    unansweredCount = 0;
+    shuffle(quizData);
+    loadQuestion();
+  }, 7000);
+}
+
+
+document.getElementById("restartBtn").onclick = restartQuiz;
+
+// iniciar quiz
+
+
+  </script>
+</body>
+</html>
